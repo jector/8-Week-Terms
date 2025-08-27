@@ -1,0 +1,166 @@
+body {
+    font-family: Karla, Arial, Helvetica, sans-serif;
+}
+
+:focus {
+    border: 0;
+    box-shadow: none !important;
+}
+
+a {
+    color: #003e7a
+}
+
+a:hover {
+    color: #003e7a;
+    text-decoration: none;
+}
+
+.tx-brand-color {
+    color: #003e7a !important;
+}
+
+.bg-brand-color {
+    background: #003e7a !important;
+}
+
+.bd-brand-color {
+    border-bottom-color: #003e7a !important;
+}
+
+.bg-brand-color-light {
+    background: rgba(255, 255, 255, 0.1) !important;
+}
+
+.bg-brand-color-blue {
+    background: rgb(235, 242, 250)
+}
+
+.bg-brand-img-lines-light {
+    background: url("https://www.wctc.edu/Files/Home-Template/NWS-Stripe-Texture.jpg");
+}
+
+.sizeDarkbg {
+    font-size: .9rem !important;
+}
+
+.sizeDarkbg::placeholder {
+    color: #e4e4e4 !important;
+}
+
+.mainMenu li a {
+    position: relative
+}
+
+.mainMenu li a:hover, .mainMenu .nav-item .active {
+    box-shadow: inset 0 -8px 0 -1px #003e7a;
+}
+
+.mainMenu li a::before {
+    content: '';
+    display: inline-block;
+    width: 1px;
+    height: 1.5rem;
+    background-color: #b1b1b1;
+    position: absolute;
+    right: 0;
+    top: 22px;
+}
+
+.filterWCTC {
+    position: relative;
+    overflow: hidden;
+    height: 535px;
+}
+
+.filterWCTC:before {
+    background: #003e7a;
+    display: block;
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    opacity: .6;
+}
+
+.filterWCTC h1 {
+    left: 5%;
+    top: 40%;
+    font-size: 4rem
+}
+@media (min-width: 1200px) {
+    .filterWCTC img {
+        width: 100%;
+    }
+}
+
+
+.breadcrumb .breadcrumb-item a {
+    text-decoration: none;
+}
+
+.breadcrumb .breadcrumb-item a:hover {
+    color: #003e7a !important;
+    text-decoration: underline;
+}
+
+.inline-lick  ul li {
+    display: inline-flex;
+    margin: 0 1rem 2rem 0;
+}
+
+.inline-lick ul li::before {
+    content: '';
+    background: #003e7a url("https://www.wctc.edu/Files/Icons/Icon-Checkmark.png") no-repeat center / 50%;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: .5rem;
+}
+
+.inline-lick ul li a {
+    text-decoration: none;
+    font-weight: bold
+}
+
+.inline-lick ul li a:hover {
+    text-decoration: underline;
+}
+
+.icon-card {
+    position: relative;
+    display: inline-block;
+    width: 32px;
+    height: 21px
+}
+
+.icon-card::before {
+    content: url("https://www.wctc.edu/Files/Icons/Events-Icon-Calendar.png");
+    line-height: 1;
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.icon-sencond::before {
+    content: url("https://www.wctc.edu/Files/Icons/Events-Icon-Clock.png")
+}
+
+footer .main-footer {
+    background: #003e7a url("https://www.wctc.edu/Files/Home-Template/footer_bg.jpg")
+}
+
+footer .nav-link {
+    text-decoration: underline;
+}
+
+footer .nav-link:hover {
+    text-decoration: none;
+}
